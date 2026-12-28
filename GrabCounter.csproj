@@ -8,6 +8,8 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- keeps the folder it was built in (and so the Windows user name) out of the DLL -->
+    <PathMap>$(MSBuildProjectDirectory)=/GrabCounter</PathMap>
     <GameManagedPath Condition="'$(GameManagedPath)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\Get To Work\Get To Work_Data\Managed</GameManagedPath>
     <RestoreAdditionalProjectSources>
       https://api.nuget.org/v3/index.json;
